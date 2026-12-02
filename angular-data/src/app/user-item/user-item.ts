@@ -7,8 +7,8 @@ import { Component } from '@angular/core';
   templateUrl: './user-item.html',
 })
 export class UserItem {
-  name: string;
+  name: string[];
   constructor() {
-    this.name = 'felipe';
+    this.name = ['Ari', 'Carlos', 'Felipe', 'Nate'];
   }
 }
